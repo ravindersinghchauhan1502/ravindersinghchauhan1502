@@ -15,8 +15,9 @@
     <path d="M870 128H1216" stroke="#7CFFB2" stroke-width="2" stroke-linecap="round"/>
     <path d="M909 172H1178" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
   </g>
-  <g filter="url(#glow)">
+  <g>
     <rect x="66" y="72" width="580" height="270" rx="20" fill="#020617" fill-opacity="0.55" stroke="#1E293B"/>
+    <rect x="66" y="72" width="580" height="270" rx="20" fill="none" stroke="#0EA5E9" stroke-opacity="0.18" filter="url(#glow)"/>
     <text x="96" y="138" fill="#7CFFB2" font-family="'Segoe UI', Arial, sans-serif" font-size="20" letter-spacing="5">AI / DATA / SYSTEMS</text>
     <text x="96" y="204" fill="#F8FAFC" font-family="'Segoe UI Semibold', Arial, sans-serif" font-size="44">Ravinder Singh Chauhan</text>
     <text x="96" y="248" fill="#93C5FD" font-family="'Segoe UI', Arial, sans-serif" font-size="22">Data Science | ML &amp; DL | Generative AI</text>
@@ -43,10 +44,10 @@
       <stop stop-color="#1D4ED8" stop-opacity="0.12"/>
       <stop offset="1" stop-color="#06B6D4" stop-opacity="0.08"/>
     </linearGradient>
-    <filter id="glow" x="54" y="60" width="604" height="294" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+    <filter id="glow" x="48" y="60" width="54" height="306" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
       <feFlood flood-opacity="0" result="BackgroundImageFix"/>
       <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
-      <feGaussianBlur stdDeviation="3" result="effect1_foregroundBlur"/>
+      <feGaussianBlur stdDeviation="5" result="effect1_foregroundBlur"/>
     </filter>
   </defs>
 </svg>
